@@ -1,1 +1,2 @@
 # n-queen-game
+The Queen Game is a classic puzzle where players place queens on a chessboard without them threatening each other.Our project brings this game to life using C# and .NET Framework that allows for the creation of desktop applications with a user-friendly interface for an interactive experience.The 8 Queen Game not only challenges players' strategic thinking but also enhances cognitive skills such as problem-solving and logical reasoning through interactive gameplay.SQL is used to store data in database
